@@ -84,3 +84,10 @@ p {
 img {
     text-align: center;
 }
+
+.two_column {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr;
+}
+
