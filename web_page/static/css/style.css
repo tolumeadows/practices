@@ -58,21 +58,19 @@ p {
     padding: 3rem;
 }
 
-
-
 .Alligator {
     --bg-image: url("/static/images/Alligators.jpg") ;
 }
 
 .Kaisona_Meeting {
-    --tint: 0.7;
+    --tint: 0.5;
     --bg-image: url("/static/images/Kaisona_Meeting.jpg") ;
     --bg-pos: center 43%;
 }
 
 .Gods {
     --bg-image: url("/static/images/Gods.jpg") ;
-    --bg-pos: center 90%;
+    --bg-pos: center 50%;
     --tint: 0.5;
 }
 
@@ -91,3 +89,9 @@ img {
     gap: 10rem;
 }
 
+.two_column_image {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    margin-inline: 10rem;
+}
