@@ -42,9 +42,14 @@ p {
     text-align: center;
 }
 
-.highlight {
+.highlight_kaisoon {
     color: rgb(230, 125, 125);
 }
+
+.highlight_ghard {
+    color: rgb(115, 146, 138)
+}
+
 
 .Dark_Banner {
     background: 
@@ -93,5 +98,9 @@ img {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 5rem;
-    margin-inline: 10rem;
+    margin-inline: 1rem;
+}
+
+.no_bg_text {
+    margin-block: 6rem;
 }
