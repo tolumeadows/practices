@@ -1,14 +1,28 @@
 <!DOCTYPE HTML>
 <html>
     <head>
-        <title>The <span class="highlight">Kaisoons</span></title>
-        <link href="{{url_for('static', filename='css/style.css')}}" rel="stylesheet">
+        <!-- Meta tags for character encoding and viewport for phones and such -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Connects this HTML file to the CSS file -->
+        <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+
+        <!-- Google Fonts preconnects -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+        
+        <!-- Page title -->
+        <title>Meet the Kaisoons</title>
     </head>
 
     <body>
-        <h1>The <span class="highlight">Kaisoons</span></h1>
-        <p><em>The paintings and which <span class="highlight">Kaisoons</span> appear in each one.</em></p>
-
+        <div class="Dark_Banner Alligator">
+            <h1>Please greet the <span class="highlight">Kaisonas</span></h1>
+            <p><em>The paintings and which <span class="highlight">Kaisonas</span> appear in each one.</em></p>
+        </div>
         <div>
             <ul>
                 <li>Moths: Epicephalas</li>
