@@ -87,7 +87,7 @@ img {
 
 .two_column {
     display: grid;
-    gap: 1rem;
     grid-template-columns: 1fr 1fr;
+    gap: 10rem;
 }
 
