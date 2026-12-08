@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width initial-scale=1.0">
+
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
+            <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+
+            <link href= "{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+
+            <title>Landing</title>
+        </head>
+
+        <body>
+            <ol class="archive_list">
+                <li>The pure clinging to life.</li>
+                <li>Wait, Where Did My Head Go?</li>
+                <li>Waves</li>
+                <li>The Red Inside Me</li>
+                <li>Emergence</li>
+                <li>Blue</li>
+                <li>???</li>
+
+                {% for i in range(25) %}
+                    <li>...</li>
+                {% endfor %}
+
+                <li>The Boy with the Thin Epaulettes</li>
+                <li>Angels Are Coming</li>
+
+                <li><a href="/index">Kaisoon</a></li>
+
+                <li class='next_up'>???</li>
+
+                {% for i in range(5) %}
+                    <li>???</li>
+                {% endfor %}
+                
+            </ol>
+        </body>
+
+    </html>
