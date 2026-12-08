@@ -4,6 +4,7 @@ body {
     font-family: 'Plus Jakarta Sans', sans-serif;
     line-height: 1.2;
     margin-block: 0;
+    overflow-x: hidden;
 }
 
 
@@ -106,11 +107,16 @@ img {
 }
 
 .archive_list {
-    padding-left: 5rem;
+    padding-left: 0;
+    margin-left: 1rem;
+    list-style-position:inside;
 }
 .archive_list li {
-    font-size: 2.5rem;
+    font-size: 4rem;
+    padding-left: 2rem;
+    border-left: 2px solid rgb(187, 202, 235);
 }
+
 
 .archive_list li:hover{
     color:aliceblue;
@@ -128,4 +134,38 @@ img {
 .archive_list li a {
     color:rgb(230, 125, 125);
     text-decoration: none;
+}
+
+@keyframes pulse_drop {
+  0%   { transform: scale(1); }
+  14%  { transform: scale(1.08); } /* First beat ("lub") */
+  28%  { transform: scale(1); }
+  42%  { transform: scale(1.06); } /* Second quick beat ("dub") */
+  70%  { transform: scale(1); }    /* Settles back down */
+  100% { transform: scale(1); }    /* Rests before the next beat */
+}
+
+.archive_list li.current_drop {
+    transform-origin: left center;
+    animation: pulse_drop 1.8s ease-in-out 0.6s infinite;
+    border-left-color:black;
+}
+
+.archive_list li.current_drop ~ li {
+    border-left-color: rgb(187, 202, 235);
+}
+
+
+.archive_list li.current_drop::marker {
+    content:"♡♡  ";  
+    color:rgb(230, 125, 125);
+}
+
+.archive_list li.current_drop:hover::marker { 
+    color:rgb(255, 72, 72);
+}
+
+.archive_list li.current_drop:hover,
+.archive_list li.current_drop:hover a {
+    color:rgb(255, 72, 72);
 }

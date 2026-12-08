@@ -31,15 +31,33 @@
                 <li>The Boy with the Thin Epaulettes</li>
                 <li>Angels Are Coming</li>
 
-                <li><a href="/index">Kaisoon</a></li>
+                <li class='current_drop'><a href="/index">Kaisoon ♡♡</a></li>
 
                 <li class='next_up'>???</li>
+
+                <!-- COME BACK TO THIS, ITS THE TEXT WHEN U HOVER OVER THE NEXT DROP-->
+                <!-- <div id="cursor_tag">Coming 2027</div> -->
 
                 {% for i in range(5) %}
                     <li>???</li>
                 {% endfor %}
                 
             </ol>
+
+            <script>
+                // prevents the visitor from snapping back to the place they left off on
+                if ('scrollRestoration' in history) {
+                    history.scrollRestoration = 'manual';
+                }
+
+                // does the autoscrolling
+                window.addEventListener('DOMContentLoaded', () => {
+                    const currDrop = document.querySelector('.current_drop');
+                    if (currDrop) {
+                        currDrop.scrollIntoView({behavior:'smooth', block:'center'});
+                    }
+                });
+            </script>
         </body>
 
     </html>
